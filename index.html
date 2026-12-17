@@ -111,7 +111,7 @@ h1{font-size:clamp(34px,4.2vw,54px);line-height:1.04;letter-spacing:-.032em;font
 .sk>div{height:10px;border-radius:5px;background:color-mix(in srgb,var(--n-rule) 70%,transparent);overflow:hidden}
 .sk i{display:block;height:100%;border-radius:5px;background:var(--n-ink);transform-origin:left;animation:grow .9s .4s cubic-bezier(.2,.7,.2,1) both}
 .sk b{text-align:right;font-weight:600}
-@keyframes grow{from{transform:scaleX(0)}}@keyframes pop{from{opacity:0;transform:scale(0)}}
+@keyframes grow{from{clip-path:inset(0 100% 0 0)}}@keyframes pop{from{opacity:0;transform:scale(0)}}
 @media(max-width:600px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.sk{grid-template-columns:104px minmax(0,1fr) 18px}}
 .cap{margin-top:12px;font-size:14px;color:var(--mute);max-width:44em}
 </style>
