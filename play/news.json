@@ -1,0 +1,9 @@
+{
+  "checked": "2026-12-24",
+  "items": [
+    {"tool": "Excel", "date": "2026-12-16", "title": "Show Changes now has filters", "text": "When many people edit a file, you can filter the list of changes and find the edit you need.", "link": "https://techcommunity.microsoft.com/blog/ExcelBlog/your-workbook-your-call-review-filter-and-undo/4573869"},
+    {"tool": "Excel", "date": "2026-12-01", "title": "A cell can hold a whole product", "text": "The new ENTITY function puts a name, price and supplier in a single cell. Microsoft 365 Insiders get it first.", "link": "https://techcommunity.microsoft.com/blog/excelblog/a-more-powerful-excel-new-functions-and-copilot-capabilities/4573868"},
+    {"tool": "Power Automate", "date": "2026-11-30", "title": "Copilot was removed from the flow designer", "text": "You add the steps yourself or start from a template. Flow Runner lets you practise that.", "link": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming"},
+    {"tool": "Power Automate", "date": "2026-08-31", "title": "The Power Automate phone app has ended", "text": "Your flows still run. Approve requests in the Approvals app in Teams.", "link": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming"}
+  ]
+}

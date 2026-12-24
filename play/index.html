@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eluppam Play: learn Excel and Power Automate with small games</title>
+<meta name="description" content="Free games that teach Excel and Power Automate to beginners, one small level at a time. No sign-in. Works on a phone.">
+<meta property="og:title" content="Eluppam Play: learn Excel and Power Automate">
+<meta property="og:description" content="Free games for beginners, one small level at a time. No sign-in.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://muhammedmansoor.github.io/play/">
+<meta name="theme-color" content="#8fd3ff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffd84d'/%3E%3Ccircle cx='11' cy='13' r='3' fill='%230d2748'/%3E%3Ccircle cx='21' cy='13' r='3' fill='%230d2748'/%3E%3Cpath d='M10 20q6 6 12 0' stroke='%230d2748' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d2748;--sky:#8fd3ff;--sun:#ffd84d;--orange:#ff6a45;--soft:#47607d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:600 18px/1.45 Nunito,system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:900}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+.wrap{max-width:1152px;margin:0 auto;padding:0 24px}
+.big{font-size:clamp(33px,4vw,48px);line-height:1.08;letter-spacing:-.025em}
+svg{display:block;width:100%;height:auto}
+
+.hero{position:relative;background:var(--sky);overflow:hidden}
+.floor{position:absolute;left:0;right:0;bottom:0;height:262px;background:var(--sun)}
+.hero .in{position:relative;max-width:1200px;margin:0 auto;padding:14px 24px 44px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px}
+.logo{font-weight:900;font-size:25px;line-height:48px;text-decoration:none;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:0 clamp(12px,2.2vw,28px);font-weight:800;font-size:clamp(15px,1.5vw,18px)}
+nav a{line-height:46px;text-decoration:none;white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+.top{text-align:center;padding:clamp(18px,2.4vw,30px) 0 30px}
+h1{margin:0 auto;max-width:17em;font-size:clamp(35px,5.1vw,64px);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+.top p{margin-top:12px;font-size:clamp(18px,1.7vw,22px)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;align-items:end}
+.course{display:flex;flex-wrap:wrap;gap:14px 16px;align-items:end;justify-content:center}
+.course>button{flex:0 1 270px;min-width:0}
+.course>div{flex:1 1 220px;min-width:0}
+.says{background:#fff;border-radius:22px 22px 22px 5px;padding:15px 16px;min-height:108px;margin-bottom:14px;font-size:clamp(16px,1.5vw,19px);line-height:1.35}
+.course h2{font-size:clamp(20px,2.3vw,29px);line-height:1.1;letter-spacing:-.01em}
+.size{margin:2px 0 12px}
+.go{display:block;background:var(--c);color:#fff;border-radius:16px;padding:15px 8px;text-align:center;text-decoration:none;font-weight:900;box-shadow:0 6px 0 var(--d);margin-bottom:6px}
+.go:active{transform:translateY(4px);box-shadow:0 2px 0 var(--d)}
+.stage{display:flex;flex-wrap:wrap;gap:30px 44px;align-items:end}
+.stage .course{flex:1 1 500px;min-width:0;flex-wrap:nowrap}
+.stage .course>button{flex:none;width:min(250px,43%)}
+.stage .course>div{flex:1 1 0}
+.row{flex:1 1 540px;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:16px 8px}
+.row button{font-weight:900;font-size:16px;line-height:1.15}
+.row svg{width:88px;margin:0 auto 6px}
+.row span{display:block;min-height:37px}
+.hop{animation:hop .35s ease-out}
+@keyframes hop{40%{transform:translateY(-14px)}}
+
+.next{background:var(--orange)}
+.next .wrap{padding-top:40px;padding-bottom:42px;display:flex;flex-wrap:wrap;gap:20px 56px;align-items:center}
+.next h2{font-size:clamp(29px,3vw,38px);line-height:1.1;letter-spacing:-.02em}
+.next .wrap>div:first-child{flex:1 1 380px;min-width:0}
+.next .wrap>div:first-child p{margin-top:6px}
+.picks{flex:1 1 460px;min-width:0;display:flex;flex-wrap:wrap;gap:10px}
+.picks>a,.picks>button{background:#fff;border-radius:14px;padding:12px 20px;font-weight:800;text-decoration:none}
+.picks>button[aria-expanded=true]{background:var(--ink);color:#fff}
+#ask{flex:1 1 100%;min-width:0;margin-top:8px}
+#ask[hidden]{display:none}
+#ask label{display:block;font-weight:800;margin-bottom:8px}
+#ask div{display:flex;flex-wrap:wrap;gap:10px}
+#ask input{flex:1 1 230px;width:100%;min-width:0;border:3px solid var(--ink);border-radius:14px;padding:11px 16px;background:#fff}
+#ask button{background:var(--ink);color:#fff;border-radius:14px;padding:14px 20px;font-weight:800}
+#hint{flex:1 1 100%;font-weight:800}
+#hint:empty{display:none}
+
+#news{padding-top:74px;padding-bottom:78px}
+#news>p{margin:8px 0 34px;color:var(--soft)}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:38px 64px}
+.tag{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:16px;color:var(--soft);margin-bottom:8px}
+.tag b{background:var(--c);color:#fff;border-radius:8px;padding:3px 11px;font-weight:800}
+.items h3{font-size:23px;line-height:1.25;margin-bottom:6px}
+.items a{font-weight:800}
+
+.dark{background:var(--ink);color:#fff}
+.train{padding-top:70px;padding-bottom:74px;display:flex;flex-wrap:wrap;gap:40px 64px}
+.train>div:first-child{flex:1 1 460px;min-width:0}
+.train h2{font-size:clamp(38px,4.6vw,58px);line-height:1.03}
+.train h2+p{margin-top:14px;max-width:50ch}
+.train h3{font-size:18px;font-weight:800;margin:28px 0 10px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts button{min-height:54px;padding:8px 24px;border-radius:999px;border:2px solid #fff;color:#fff;font-weight:800}
+.opts button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.msg{flex:1 1 380px;min-width:0;background:#fff;color:var(--ink);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.msg p:first-child{font-weight:800}
+#text{background:#dff7d3;border-radius:18px 18px 4px 18px;padding:18px 20px;font-size:19px;min-height:112px}
+.msg a{display:block;text-align:center;text-decoration:none;font-weight:900;border-radius:999px;padding:15px 12px;border:2px solid var(--ink)}
+.msg a :focus-visible,.msg a:focus-visible{outline-color:var(--ink)}
+#wa{margin-top:auto;background:var(--sun);border-color:var(--sun)}
+
+#creator{padding-top:78px;padding-bottom:78px;display:flex;flex-wrap:wrap;gap:22px 72px}
+#creator>div{flex:1 1 340px;min-width:0}
+#creator>div+div{flex:1 1 480px;font-size:19px}
+.name{margin-top:14px;font-weight:900;font-size:25px;line-height:1.2}
+.links{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:14px;font-weight:800}
+.links a{line-height:46px}
+
+#feedback{background:var(--sun);overflow:hidden}
+#feedback .wrap{padding-top:44px;display:flex;flex-wrap:wrap;align-items:end;gap:26px 60px}
+#feedback .wrap>div:first-child{flex:1 1 440px;min-width:0;padding-bottom:50px}
+#feedback p{margin:10px 0 22px;max-width:50ch;font-size:19px}
+.wab{display:inline-block;background:var(--ink);color:#fff;font-weight:900;text-decoration:none;border-radius:16px;padding:16px 26px}
+.duo{flex:0 1 380px;margin:0 auto;height:230px;display:grid;grid-template-columns:repeat(2,minmax(0,170px));gap:30px}
+footer{font-size:16px;color:#dcebfb}
+footer .wrap{padding-top:20px;padding-bottom:20px}
+
+@media (max-width:1100px) and (min-width:761px){.pair{align-items:start}.pair .course>button{flex-basis:200px}.floor{height:400px}}
+@media (max-width:760px){.floor{height:352px}.many .floor{height:436px}.pair{gap:16px;align-items:start}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hop{animation:none}}
+</style>
+</head>
+<body>
+<div class="hero" id="top">
+  <div class="floor"></div>
+  <div class="in">
+    <header>
+      <a class="logo" href="#top">Eluppam Play</a>
+      <nav aria-label="Page sections"><a href="#training">Training</a><a href="#news">News</a><a href="#creator">About Creator</a><a href="#feedback">Feedback</a></nav>
+    </header>
+    <div class="top">
+      <h1 id="title">Learn Excel and Power Automate, one small game at a time</h1>
+      <p>Free, for beginners. Choose your teacher and start in one tap.</p>
+    </div>
+    <main id="courses"><noscript><p><a href="/sheet-runner/">Learn Excel</a> or <a href="/flow-runner/">learn Power Automate</a></p></noscript></main>
+  </div>
+</div>
+
+<section class="next" aria-labelledby="nx">
+  <div class="wrap">
+    <div>
+      <h2 id="nx">Which course should I make next?</h2>
+      <p>Tap one. It opens WhatsApp with the message ready.</p>
+    </div>
+    <div class="picks" id="picks">
+      <button id="other" aria-expanded="false" aria-controls="ask">Something else</button>
+      <form id="ask" hidden>
+        <label for="want">What would you like to learn?</label>
+        <div><input id="want" type="text" maxlength="120" placeholder="Type the tool or topic" autocomplete="off"><button>Send on WhatsApp</button><p id="hint" role="status"></p></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="news">
+  <h2 class="big">What changed at Microsoft</h2>
+  <p id="checked">Taken from Microsoft's own pages.</p>
+  <div class="items" id="items"></div>
+</section>
+
+<section class="dark" id="training">
+  <div class="wrap train">
+    <div>
+      <h2>Want me to teach you or your team?</h2>
+      <p>I give live training in Excel, Power BI and Power Automate. The sessions are hands-on, with exercises that fit your work.</p>
+      <h3>Who is it for?</h3>
+      <div class="opts" id="who"><button aria-pressed="true">Just me, one to one</button><button aria-pressed="false">My company team</button></div>
+      <h3>What do you want to learn?</h3>
+      <div class="opts" id="tools"><button aria-pressed="true">Excel</button><button aria-pressed="false">Power BI</button><button aria-pressed="false">Power Automate</button></div>
+    </div>
+    <div class="msg">
+      <p>Your message to me</p>
+      <p id="text" aria-live="polite"></p>
+      <a id="wa" href="https://wa.me/96598078123" target="_blank" rel="noopener">WhatsApp +965 9807 8123</a>
+      <a href="https://www.linkedin.com/in/muhammed-mansoor-c" target="_blank" rel="noopener">See my LinkedIn profile</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="creator">
+  <div>
+    <h2 class="big">About Creator</h2>
+    <p class="name">Muhammed Mansoor</p>
+    <p>BI engineer in Kuwait, from Kerala</p>
+  </div>
+  <div>
+    <p>I have trained more than 200 people in 5 countries in Excel, Power BI and Power Automate. I made these games so you can learn anywhere, even on your phone. You do not need to memorise anything. You solve one small office problem at a time.</p>
+    <p style="margin-top:14px">Eluppam means "easy" in Malayalam. It is also the name of my YouTube channel.</p>
+    <div class="links"><a href="https://youtube.com/@eluppam">YouTube</a><a href="https://www.linkedin.com/in/muhammed-mansoor-c">LinkedIn</a><a href="https://muhammedmansoor.github.io/">My work</a></div>
+  </div>
+</section>
+
+<section id="feedback">
+  <div class="wrap">
+    <div>
+      <h2 class="big">Where did you get stuck?</h2>
+      <p>Send me the level number or a screenshot on WhatsApp. Tell me what you expected to happen.</p>
+      <a class="wab" href="https://wa.me/96598078123" target="_blank" rel="noopener">WhatsApp +965 9807 8123</a>
+    </div>
+    <div class="duo" id="duo" aria-hidden="true"></div>
+  </div>
+</section>
+<footer class="dark"><p class="wrap">Practice games made by Muhammed Mansoor. Not made by Microsoft. Your progress stays in your browser.</p></footer>
+
+<script>
+/* To add a course: add one entry here. From the 3rd course the page changes to one big teacher and a row of small ones.
+   art: excel, flow, bars, app, data or code (drawings are in ART below). */
+const COURSES = [
+  {name:'Excel', art:'excel', size:'260 short levels', link:'/sheet-runner/', color:'#0f7a43', shade:'#08522b',
+   lines:['I add long lists, find any name and make reports.','Type =SUM(B2:B6) and I add five numbers for you.','Never opened Excel? Level 1 starts with 12 plus 18.']},
+  {name:'Power Automate', art:'flow', size:'20 short levels', link:'/flow-runner/', color:'#1c49cf', shade:'#0f2f91',
+   lines:['I send emails and ask for approvals while you do other work.','When a form arrives, I ask the manager. Every time.','No coding here. You put cards in order.']}
+];
+const NEXT = ['Power BI','SQL','Python','Gen AI for analysts','Microsoft Fabric','Power Apps'];
+const PHONE = '96598078123';
+
+const ink = '#0d2748';
+const ART = {
+excel:`<path d="M24 150 L6 208 M212 150 L226 92" stroke="${ink}" stroke-width="13"/><rect x="24" y="48" width="188" height="216" rx="30" fill="#fff" stroke="#0f7a43" stroke-width="15"/><rect x="194" y="246" width="36" height="36" rx="7" fill="#0f7a43" stroke="#fff" stroke-width="6"/><path d="M32 100 H204" stroke="#0f7a43" stroke-width="7"/><text x="118" y="89" text-anchor="middle" font-size="25" fill="#0f7a43">Excel</text>`,
+flow:`<path d="M34 170 L10 116 M202 170 L226 226 M118 44 V18" stroke="${ink}" stroke-width="12"/><circle cx="118" cy="14" r="12" fill="#1c49cf"/><rect x="30" y="42" width="176" height="232" rx="84" fill="#ff6a45"/><rect x="48" y="116" width="140" height="106" rx="48" fill="#fff"/><rect x="60" y="234" width="116" height="30" rx="8" fill="#1c49cf"/><text x="118" y="255" text-anchor="middle" font-size="17" fill="#fff">Automate</text>`,
+bars:`<path d="M26 206 L8 250 M212 150 L228 96" stroke="${ink}" stroke-width="13"/><rect x="22" y="136" width="66" height="136" rx="14" fill="#f29a00"/><rect x="85" y="92" width="66" height="180" rx="14" fill="#ffb629"/><rect x="148" y="40" width="66" height="232" rx="14" fill="#f29a00"/><rect x="46" y="112" width="144" height="116" rx="34" fill="#fff"/>`,
+app:`<path d="M44 160 L18 110 M192 160 L218 214" stroke="${ink}" stroke-width="13"/><rect x="44" y="32" width="148" height="242" rx="30" fill="#8a2f8f"/><rect x="58" y="62" width="120" height="180" rx="12" fill="#fff"/><path d="M100 47 H136" stroke="#fff" stroke-width="6"/><rect x="70" y="76" width="44" height="26" rx="6" fill="#e7b9ea"/><rect x="122" y="76" width="44" height="26" rx="6" fill="#e7b9ea"/>`,
+data:`<path d="M34 170 L12 120 M202 170 L224 220" stroke="${ink}" stroke-width="13"/><path d="M36 70 V238 Q36 274 118 274 Q200 274 200 238 V70 Z" fill="#fff" stroke="#b52f15" stroke-width="13"/><ellipse cx="118" cy="70" rx="82" ry="34" fill="#e2573b" stroke="#b52f15" stroke-width="13"/><path d="M36 218 Q36 246 118 246 Q200 246 200 218" stroke="#b52f15" stroke-width="9"/>`,
+code:`<path d="M22 160 L6 214 M214 160 L230 106" stroke="${ink}" stroke-width="12"/><rect x="22" y="52" width="192" height="218" rx="28" fill="#fff" stroke="#1f5fc4" stroke-width="13"/><path d="M22 100 V80 Q22 52 50 52 H186 Q214 52 214 80 V100 Z" fill="#1f5fc4"/><path d="M52 68 L64 78 L52 88 M76 88 H98" stroke="#fff" stroke-width="7"/><path d="M62 236 H100 M118 236 H172" stroke="#1f5fc4" stroke-width="9"/>`
+};
+const draw = (art, talk) => `<svg aria-hidden="true" viewBox="0 0 236 372" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Nunito,sans-serif" font-weight="900"><path d="M84 262 V350 H66 M152 262 V350 H170" stroke="${ink}" stroke-width="13"/>${ART[art]}<circle cx="88" cy="156" r="13" fill="${ink}"/><circle cx="148" cy="156" r="13" fill="${ink}"/>${talk ? `<path d="M94 188 q24 34 48 0 z" stroke="${ink}" fill="${ink}" stroke-width="8"/>` : `<path d="M96 192 q22 22 44 0" stroke="${ink}" stroke-width="9"/>`}</svg>`;
+
+const $ = id => document.getElementById(id);
+const wa = t => 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(t);
+const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+/* courses */
+let now = 0;
+const turn = {};
+function card(i) {
+  const c = COURSES[i], n = turn[i] || 0;
+  const b = el('button', {type:'button', innerHTML:draw(c.art, n % 2 == 1)});
+  b.setAttribute('aria-label', 'Hear more from the ' + c.name + ' teacher');
+  const p = el('p', {className:'says', textContent:c.lines[n % c.lines.length]});
+  p.setAttribute('aria-live', 'polite');
+  b.onclick = () => { const k = turn[i] = (turn[i] || 0) + 1; p.textContent = c.lines[k % c.lines.length]; b.innerHTML = draw(c.art, k % 2 == 1); b.firstChild.classList.add('hop'); };
+  const go = el('a', {className:'go', href:c.link, textContent:'Start learning'});
+  go.setAttribute('aria-label', 'Start learning ' + c.name);
+  go.style.cssText = `--c:${c.color};--d:${c.shade}`;
+  return el('div', {className:'course'}, b, el('div', {}, p, el('h2', {textContent:c.name}), el('p', {className:'size', textContent:c.size}), go));
+}
+function showCourses(focus) {
+  const many = COURSES.length > 2, box = $('courses');
+  document.querySelector('.hero').classList.toggle('many', many);
+  box.className = many ? 'stage' : 'pair';
+  if (!many) return box.replaceChildren(...COURSES.map((c, i) => card(i)));
+  $('title').textContent = 'Learn Excel, Power Automate and more, one small game at a time';
+  const row = el('div', {className:'row'});
+  COURSES.forEach((c, i) => { if (i == now) return;
+    const b = el('button', {type:'button', innerHTML:draw(c.art)}, el('span', {textContent:c.name}));
+    b.onclick = () => { now = i; showCourses(true); };
+    row.append(b); });
+  const big = card(now);
+  box.replaceChildren(big, row);
+  if (focus) { big.querySelector('svg').classList.add('hop'); big.querySelector('.go').focus({preventScroll:true}); if (big.getBoundingClientRect().top < 0) big.scrollIntoView(); }
+}
+showCourses();
+/* on phones and tablets the ground follows the teacher's feet */
+function ground() {
+  const f = document.querySelector('.floor'), t = document.querySelector('.course svg').getBoundingClientRect();
+  f.style.height = innerWidth > 1100 ? '' : f.parentNode.getBoundingClientRect().bottom - t.bottom + t.height * .16 + 'px';
+}
+new ResizeObserver(ground).observe($('courses'));
+$('duo').innerHTML = draw('excel') + draw('flow');
+
+/* which course next */
+NEXT.forEach(s => $('other').before(el('a', {href:wa('Hi Mansoor, please make the next course about ' + s + '.'), target:'_blank', rel:'noopener', textContent:s})));
+$('other').onclick = () => { const open = $('ask').hidden; $('ask').hidden = !open; $('other').setAttribute('aria-expanded', open); if (open) $('want').focus(); };
+$('want').oninput = () => { $('hint').textContent = ''; };
+$('ask').onsubmit = e => { e.preventDefault(); const t = $('want').value.trim();
+  if (!t) { $('hint').textContent = 'Type what you want to learn first.'; $('want').focus(); return; }
+  window.open(wa('Hi Mansoor, please make the next course about ' + t), '_blank', 'noopener'); };
+
+/* news comes from news.json */
+const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'});
+fetch('news.json', {cache:'no-cache'}).then(r => { if (!r.ok) throw 0; return r.json(); }).then(n => {
+  $('checked').textContent = "Taken from Microsoft's own pages. Last checked on " + day(n.checked) + '.';
+  $('items').replaceChildren(...n.items.map(i => {
+    const c = COURSES.find(c => c.name == i.tool), b = el('b', {textContent:i.tool});
+    b.style.setProperty('--c', c ? c.color : ink);
+    return el('article', {}, el('p', {className:'tag'}, b, day(i.date)), el('h3', {textContent:i.title}), el('p', {}, i.text + ' ', el('a', {href:i.link, target:'_blank', rel:'noopener', textContent:'Read at Microsoft'})));
+  }));
+}).catch(() => { $('checked').textContent = 'The news did not load. Please refresh the page.'; });
+
+/* training message */
+function message() {
+  const on = [...$('tools').children].filter(b => b.getAttribute('aria-pressed') == 'true').map(b => b.textContent);
+  const list = on.length > 1 ? on.slice(0, -1).join(', ') + ' and ' + on[on.length - 1] : on[0];
+  const team = $('who').children[1].getAttribute('aria-pressed') == 'true';
+  const t = 'Hi Mansoor, I would like ' + (team ? 'corporate training for my team' : 'one-to-one training') + (list ? ' in ' + list : '') + '. Can we talk about it?';
+  $('text').textContent = t; $('wa').href = wa(t);
+}
+[...$('who').children].forEach(b => b.onclick = () => { [...$('who').children].forEach(x => x.setAttribute('aria-pressed', x == b)); message(); });
+[...$('tools').children].forEach(b => b.onclick = () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') != 'true'); message(); });
+message();
+</script>
+</body>
+</html>
